@@ -34,5 +34,7 @@ ignore = ["RUF012", "BLE001", "TRY002", "EXE001", "SIM102"]
 
 [dependency-groups]
 dev = [
+    "jupyterlab>=4.6.6",
+    "notebook>=7.6.5",
     "ruff>=0.16.8",
 ]
